@@ -1,0 +1,10 @@
+crewai
+crewai-tools
+langchain
+langchain_community
+langchain-openai
+openai
+python-dotenv
+beautifulsoup4
+requests
+lxml 
